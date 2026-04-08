@@ -1,0 +1,2 @@
+# Krituuuu-
+No ways 
